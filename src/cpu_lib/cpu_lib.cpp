@@ -3,7 +3,7 @@
  * @brief Implementation file for CpuTesting class — Sequoia x86 RT 5 (x86 SoM)
  * @details Tests the quad-core Cortex-A76 CPU running at up to 2.4 GHz.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "cpu_lib.h"
 #include "../platform_sequoia_x86_rt.h"

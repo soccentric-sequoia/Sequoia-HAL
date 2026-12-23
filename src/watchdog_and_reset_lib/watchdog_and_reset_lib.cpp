@@ -4,7 +4,7 @@
  *        Sequoia watchdog: platform I/O hardware watchdog, exposed as /dev/watchdog0.
  *        Reset reason available via sequoia-sysmon thermal_status and dmesg.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "watchdog_and_reset_lib.h"
 #include "../platform_sequoia_x86_rt.h"

@@ -3,7 +3,7 @@
  * @brief Implementation file for CommunicationInterfaceTesting class
  *        Targeted at Sequoia x86 RT 5 platform.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "communication_interface_lib.h"
 #include "../platform_sequoia_x86_rt.h"

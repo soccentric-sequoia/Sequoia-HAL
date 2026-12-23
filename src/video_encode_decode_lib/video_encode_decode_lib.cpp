@@ -2,7 +2,7 @@
  * @file video_encode_decode_lib.cpp
  * @brief Implementation file for VideoEncodeDecodeTesting class – Sequoia x86 RT 5
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC *
+ * @copyright (C) SOCCENTRIC LLC *
  * Sequoia video codec hardware specifications (x86 SoM VPU / platform I/O):
  *   generic-codec (V4L2 M2M firmware codec via VPU):
  *     - H.264 encode up to 1920×1080 @ 60 fps

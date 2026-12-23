@@ -3,7 +3,7 @@
  * @brief Implementation file for ClockAndTimingTesting class
  *        Targets Sequoia x86 RT 5 platform.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "clock_and_timing_lib.h"
 #include "../platform_sequoia_x86_rt.h"

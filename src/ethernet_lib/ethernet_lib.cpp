@@ -4,7 +4,7 @@
  *        Tests the x86 SoM built-in Gigabit Ethernet (1 GbE, not 10 GbE).
  *        Sequoia does NOT have 10 GbE hardware.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "ethernet_lib.h"
 #include "../platform_sequoia_x86_rt.h"

@@ -4,7 +4,7 @@
  *        x86 SoM has two thermal zones (cpu-thermal and platform I/O south-bridge).
  *        Throttle onset: 80°C; soft shutdown: 85°C.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "thermal_management_lib.h"
 #include "../platform_sequoia_x86_rt.h"
