@@ -38,3 +38,10 @@ build_*/**/*
 build
 # CPack staging output
 _CPack_Packages/
+
+# Keep the standard docs tracked
+!docs/
+docs/*
+!docs/getting-started.md
+!docs/overview.md
+!docs/diagrams/
